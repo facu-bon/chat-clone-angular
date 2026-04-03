@@ -1,0 +1,13 @@
+<div class="container">
+
+  <app-sidebar
+    [chats]="chats"
+    (chatSelected)="selectChat($event)"
+    (newChat)="createChat($event)">
+  </app-sidebar>
+
+  <app-chat-window
+    [chat]="selectedChat">
+  </app-chat-window>
+
+</div>

@@ -1,0 +1,31 @@
+<div class="chat">
+
+    @if (chat) {
+
+    <h3>{{ chat.name }}</h3>
+
+    <div class="messages" #messagesContainer>
+        @for (msg of chat.messages; track $index) {
+        <div class="message" [class.user]="msg.from === 'user'" [class.app]="msg.from === 'app'">
+
+            {{ msg.text }}
+
+            <div class="time">
+                {{ msg.time | date:'shortTime' }}
+            </div>
+
+        </div>
+        }
+    </div>
+
+    <div class="input-area">
+        <input [(ngModel)]="newMessage" (keyup.enter)="sendMessage()" placeholder="Escribí un mensaje">
+
+        <button (click)="sendMessage()">Enviar</button>
+    </div>
+
+    } @else {
+    <h3 class="empty">Seleccioná un chat</h3>
+    }
+
+</div>

@@ -1,0 +1,20 @@
+<div class="sidebar">
+
+    <div class="new-chat">
+        <input [(ngModel)]="newChatName" placeholder="Nuevo chat">
+        <button (click)="createChat()">Crear</button>
+    </div>
+
+    @for (chat of chats; track chat.id) {
+    <div (click)="select(chat)" class="chat-item">
+
+        <div>{{ chat.name }}</div>
+
+        @if (chat.messages.length > 0) {
+        <small>{{ chat.messages[chat.messages.length - 1].text }}</small>
+        }
+
+    </div>
+    }
+
+</div>

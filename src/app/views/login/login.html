@@ -1,0 +1,11 @@
+<div class="login">
+    <h2>Login</h2>
+
+    <input type="password" [(ngModel)]="password" placeholder="Contraseña" (keyup.enter)="login()">
+
+    <button (click)="login()">Entrar</button>
+
+    @if (error) {
+    <p class="error">{{ error }}</p>
+    }
+</div>

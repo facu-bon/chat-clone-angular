@@ -1,0 +1,79 @@
+.chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* animación */
+.message {
+    animation: fadeIn 0.3s ease;
+}
+
+/* mensajes */
+.user {
+    align-self: flex-end;
+    background-color: #dcf8c6;
+    margin: 5px;
+    padding: 8px;
+    border-radius: 10px;
+    max-width: 60%;
+}
+
+.app {
+    align-self: flex-start;
+    background-color: #eee;
+    margin: 5px;
+    padding: 8px;
+    border-radius: 10px;
+    max-width: 60%;
+}
+
+/* input */
+.input-area {
+    display: flex;
+    border-top: 1px solid #ccc;
+    padding-top: 5px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    margin-left: 5px;
+    transition: transform 0.1s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* hora */
+.time {
+    font-size: 10px;
+    color: gray;
+    text-align: right;
+}
+
+/* animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

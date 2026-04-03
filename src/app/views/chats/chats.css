@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+app-sidebar {
+    width: 30%;
+}
+
+app-chat-window {
+    flex: 1;
+    display: flex;
+}
