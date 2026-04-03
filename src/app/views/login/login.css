@@ -1,12 +1,45 @@
+body {
+    background: #f0f2f5;
+}
+
 .login {
+    width: 300px;
+    margin: 120px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
-    width: 200px;
-    margin: 100px auto;
+}
+
+.login h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.login input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login button {
+    padding: 10px;
+    border: none;
+    background: #0084ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login button:hover {
+    background: #006fd6;
 }
 
 .error {
     color: red;
     font-size: 12px;
-    margin-top: 5px;
+    text-align: center;
 }

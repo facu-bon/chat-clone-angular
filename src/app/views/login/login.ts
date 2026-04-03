@@ -20,7 +20,7 @@ export class Login {
       localStorage.setItem('user', 'ok');
       this.router.navigate(['/chats']);
     } else {
-      this.error = 'Contraseña incorrecta';
+      this.error = 'La contraseña incorrecta pero puede ser "pepe123"';
     }
   }
 }

@@ -1,45 +1,65 @@
 .sidebar {
-    width: 70%;
-    border-right: 1px solid #ccc;
-    padding: 10px;
-
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
-.chat-item {
-    padding: 8px;
-    cursor: pointer;
-
-}
-
-.chat-item:hover {
-    background-color: #eee;
-}
-
+/* crear chat */
 .new-chat {
-    display: flex;
-    margin-bottom: 10px;
-
+  display: flex;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
 }
 
 .new-chat input {
-    flex: 1;
-    width: 50%;
+  flex: 1;
+  padding: 6px;
 }
 
-.chat-item small {
-    display: block;
-    color: gray;
-    font-size: 12px;
+.new-chat button {
+  margin-left: 5px;
 }
 
+/* lista */
+.chat-item {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #f1f1f1;
+  transition: background 0.2s;
+}
+
+.chat-item:hover {
+  background: #f5f5f5;
+}
+
+/* fila superior */
+.chat-item img {
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+/* nombre */
+.chat-item div {
+  font-weight: bold;
+}
+
+/* estado */
 .online {
-    color: green;
-    font-size: 12px;
-    margin-left: 5px;
+  color: green;
+  font-size: 12px;
 }
 
 .offline {
-    color: gray;
-    font-size: 12px;
-    margin-left: 5px;
+  color: gray;
+  font-size: 12px;
+}
+
+/* último mensaje */
+.chat-item small {
+  color: #777;
+  font-size: 12px;
+  margin-top: 5px;
+  
 }

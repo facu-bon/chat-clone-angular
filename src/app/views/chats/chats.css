@@ -1,3 +1,10 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+
 .container {
     display: flex;
     height: 100vh;
@@ -5,9 +12,12 @@
 
 app-sidebar {
     width: 30%;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
 }
 
 app-chat-window {
     flex: 1;
     display: flex;
+    background: #dbdbdb;
 }

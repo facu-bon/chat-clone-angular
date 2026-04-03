@@ -13,12 +13,17 @@
     flex-direction: column;
 }
 
-/* animación */
-.message {
-    animation: fadeIn 0.3s ease;
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
 }
 
-/* mensajes */
+
 .user {
     align-self: flex-end;
     background-color: #dcf8c6;
@@ -30,42 +35,57 @@
 
 .app {
     align-self: flex-start;
-    background-color: #eee;
+    background-color: #ffffff;
     margin: 5px;
     padding: 8px;
     border-radius: 10px;
     max-width: 60%;
 }
 
-/* input */
+
 .input-area {
     display: flex;
-    border-top: 1px solid #ccc;
-    padding-top: 5px;
+    padding: 10px;
+    background: #f0f0f0;
+    border-radius: 5px;
 }
 
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: #ffffff;
+}
 input {
     flex: 1;
     padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
 }
 
 button {
     margin-left: 5px;
-    transition: transform 0.1s ease;
+    padding: 8px 12px;
+    border: none;
+    background: #0084ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
-button:active {
-    transform: scale(0.95);
+button:hover {
+    background: #006fd6;
 }
 
-/* hora */
+
 .time {
     font-size: 10px;
     color: gray;
     text-align: right;
 }
 
-/* animación */
+
 @keyframes fadeIn {
     from {
         opacity: 0;

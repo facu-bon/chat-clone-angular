@@ -6,8 +6,9 @@
     (newChat)="createChat($event)">
   </app-sidebar>
 
-  <app-chat-window
-    [chat]="selectedChat">
-  </app-chat-window>
+<app-chat-window
+  [chat]="selectedChat"
+  (updated)="saveChats()">
+</app-chat-window>
 
 </div>

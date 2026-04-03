@@ -2,7 +2,11 @@
 
     @if (chat) {
 
-    <h3>{{ chat.name }}</h3>
+        
+        <h3 class="title"> 
+            <img [src]="chat.avatar" width="40" height="40" style="border-radius:50%; margin-right:10px;" >
+            {{ chat.name }}
+        </h3>
 
     <div class="messages" #messagesContainer>
         @for (msg of chat.messages; track $index) {

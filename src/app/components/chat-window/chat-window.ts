@@ -1,6 +1,7 @@
 import { DatePipe } from '@angular/common';
 import { Component, Input, ChangeDetectorRef } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { Output, EventEmitter } from '@angular/core';
 
 
 @Component({
@@ -14,8 +15,8 @@ export class ChatWindow {
 
   @Input() chat: any;
   newMessage = '';
-
-  constructor(private cdr: ChangeDetectorRef) {}
+  @Output() updated = new EventEmitter<void>(); 
+  constructor(private cdr: ChangeDetectorRef) { }
 
   sendMessage() {
     if (!this.newMessage.trim()) return;
@@ -38,8 +39,10 @@ export class ChatWindow {
         }
       ];
 
-      this.cdr.detectChanges(); // 🔥 el fix que descubrimos
+      this.cdr.detectChanges();
+      this.updated.emit();
     }, 1000 + Math.random() * 2000);
+    this.updated.emit();
   }
 
   getAutoReply(text: string) {

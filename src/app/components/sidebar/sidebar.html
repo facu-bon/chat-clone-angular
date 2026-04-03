@@ -6,12 +6,24 @@
     </div>
 
     @for (chat of chats; track chat.id) {
-    <div (click)="select(chat)" class="chat-item">
+    <div class="chat-item" (click)="select(chat)">
 
-        <div>{{ chat.name }}</div>
+        <div style="display:flex; align-items:center; gap:10px;">
+            <img [src]="chat.avatar" width="40" height="40">
 
-        @if (chat.messages.length > 0) {
-        <small>{{ chat.messages[chat.messages.length - 1].text }}</small>
+            <div>
+                <div>{{ chat.name }}</div>
+
+                @if (chat.messages.length > 0) {
+                <small>{{ chat.messages[chat.messages.length - 1].text }}</small>
+                }
+            </div>
+        </div>
+
+        @if (chat.online) {
+        <span class="online">● Online</span>
+        } @else {
+        <span class="offline">● Offline</span>
         }
 
     </div>
